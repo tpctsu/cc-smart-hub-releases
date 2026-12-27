@@ -1,12 +1,12 @@
 {
-  "versionCode": 15,
-  "versionName": "1.0.14",
+  "versionCode": 16,
+  "versionName": "1.0.15",
   "minSupportedVersion": 1,
-  "downloadUrl": "https://github.com/tpctsu/cc-smart-hub-releases/releases/download/v1.0.14/creative-chaos-hub.apk",
-  "apkUrl": "https://github.com/tpctsu/cc-smart-hub-releases/releases/download/v1.0.14/creative-chaos-hub.apk",
-  "apkSizeBytes": 23332939,
-  "apkSha256": "3006F26DB055DDC4F871031104D086597BDA66C47AC75D96D5E8B420676899BD",
-  "changelog": "v1.0.14: Αφαίρεση κενού πάνω από τις κάρτες, ίσο ύψος καρτών, πραγματική απομακρυσμένη κατάσταση Wi-Fi Χώρου από το Firebase και εικονίδιο OTA που αναβοσβήνει όταν υπάρχει νέα έκδοση.",
-  "releaseNotes": "v1.0.14: Αφαίρεση κενού πάνω από τις κάρτες, ίσο ύψος καρτών, πραγματική απομακρυσμένη κατάσταση Wi-Fi Χώρου από το Firebase και εικονίδιο OTA που αναβοσβήνει όταν υπάρχει νέα έκδοση.",
+  "downloadUrl": "https://github.com/tpctsu/cc-smart-hub-releases/releases/download/v1.0.15/creative-chaos-hub.apk",
+  "apkUrl": "https://github.com/tpctsu/cc-smart-hub-releases/releases/download/v1.0.15/creative-chaos-hub.apk",
+  "apkSizeBytes": 23775507,
+  "apkSha256": "0F87CB18EDB80B5282EA71AB8DDB004AF341DB84ED3A50BF2D12B253CA38B90E",
+  "changelog": "v1.0.15: Smart Printers (SNMP toner/σελίδες, Test Page, Smart Routing, Share-to-Print, Cost Estimator ΔΕΗ, Visitor QR Print Portal), Wi-Fi Χώρου & 2-Floor RF Sonar (GPS Tameio, κατόψεις Ημιωρόφου/Ισογείου, τομή Τ1 17cm πλάκα, alert άγνωστης παρουσίας), Smart Lighting (5 σενάρια, Πλήρες Κλείσιμο με safety lights + ηλιακό πρόγραμμα Δάφνης, SOS αποτροπής, κόστος ΔΕΗ), Καμίνι (Ανενεργό/Τελευταία δεδομένα, ΔΕΗ στις Ρυθμίσεις), Κάμερα (AXIS/XProtect ARMED/PAUSED/TRIGGER & 1-Tap launcher), Dashboard (χωρίς κύκλους στα buttons, τίτλοι δίπλα στα εικονίδια).",
+  "releaseNotes": "v1.0.15: Smart Printers (SNMP toner/σελίδες, Test Page, Smart Routing, Share-to-Print, Cost Estimator ΔΕΗ, Visitor QR Print Portal), Wi-Fi Χώρου & 2-Floor RF Sonar (GPS Tameio, κατόψεις Ημιωρόφου/Ισογείου, τομή Τ1 17cm πλάκα, alert άγνωστης παρουσίας), Smart Lighting (5 σενάρια, Πλήρες Κλείσιμο με safety lights + ηλιακό πρόγραμμα Δάφνης, SOS αποτροπής, κόστος ΔΕΗ), Καμίνι (Ανενεργό/Τελευταία δεδομένα, ΔΕΗ στις Ρυθμίσεις), Κάμερα (AXIS/XProtect ARMED/PAUSED/TRIGGER & 1-Tap launcher), Dashboard (χωρίς κύκλους στα buttons, τίτλοι δίπλα στα εικονίδια).",
   "isMandatory": false
 }
