@@ -1,0 +1,12 @@
+{
+  "versionCode": 14,
+  "versionName": "1.0.13",
+  "minSupportedVersion": 1,
+  "downloadUrl": "https://github.com/tpctsu/cc-smart-hub-releases/releases/download/v1.0.13/creative-chaos-hub.apk",
+  "apkUrl": "https://github.com/tpctsu/cc-smart-hub-releases/releases/download/v1.0.13/creative-chaos-hub.apk",
+  "apkSizeBytes": 23316551,
+  "apkSha256": "1C196A370F8CA7559CE5252455F63E023A035741D5CD5E500990D343439A16B4",
+  "changelog": "v1.0.13: Μόνιμο GitHub Releases OTA + multi-source έλεγχος (HiveMQ, EMQX, GitHub raw).",
+  "releaseNotes": "v1.0.13: Μόνιμο GitHub Releases OTA + multi-source έλεγχος (HiveMQ, EMQX, GitHub raw).",
+  "isMandatory": false
+}
