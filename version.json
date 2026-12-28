@@ -1,12 +1,12 @@
 {
-  "versionCode": 24,
-  "versionName": "1.0.23",
+  "versionCode": 25,
+  "versionName": "1.0.24",
   "minSupportedVersion": 1,
-  "downloadUrl": "https://github.com/tpctsu/cc-smart-hub-releases/releases/download/v1.0.23/creative-chaos-hub.apk",
-  "apkUrl": "https://github.com/tpctsu/cc-smart-hub-releases/releases/download/v1.0.23/creative-chaos-hub.apk",
-  "apkSizeBytes": 27325628,
-  "apkSha256": "9008702EB50E4FEE65F3073BD7A53F756E9DFB4AF50A32C94DF548B8229E7CD3",
-  "changelog": "v1.0.23: Προεπιλεγμένη κάμερα Tapo C530WS (Koinsep) στη 192.168.1.87 (MAC 60:15:6F:C6:2E:77) + κουμπί Αυτόματης Εύρεσης στο LAN (:554/:2020), ενσωμάτωση στο StudioLanDetector, και μόνιμο tools/publish_ota_manifest.py για αυτόματο συγχρονισμό OTA.",
-  "releaseNotes": "v1.0.23: Προεπιλεγμένη κάμερα Tapo C530WS (Koinsep) στη 192.168.1.87 (MAC 60:15:6F:C6:2E:77) + κουμπί Αυτόματης Εύρεσης στο LAN (:554/:2020), ενσωμάτωση στο StudioLanDetector, και μόνιμο tools/publish_ota_manifest.py για αυτόματο συγχρονισμό OTA.",
+  "downloadUrl": "https://github.com/tpctsu/cc-smart-hub-releases/releases/download/v1.0.24/creative-chaos-hub.apk",
+  "apkUrl": "https://github.com/tpctsu/cc-smart-hub-releases/releases/download/v1.0.24/creative-chaos-hub.apk",
+  "apkSizeBytes": 27325632,
+  "apkSha256": "352618F7A4494388E1EAABBD9AD78813D4A06D4602D749287CA91A292EFC79A4",
+  "changelog": "v1.0.24: Υποστήριξη ασφαλούς VPN Tunnel (TRANSPORT_VPN στο StudioLanDetector/SpaceStatusCard για πρόσβαση σε Tapo, εκτυπωτές & ESP32 από 5G/σπίτι χωρίς να αφοπλίζει τις κάμερες) + Οι κάμερες εισόδου (AXIS P1448-LE & Tapo C530WS) μένουν μόνιμα ARMED (κλειστό by default το Auto-Pause).",
+  "releaseNotes": "v1.0.24: Υποστήριξη ασφαλούς VPN Tunnel (TRANSPORT_VPN στο StudioLanDetector/SpaceStatusCard για πρόσβαση σε Tapo, εκτυπωτές & ESP32 από 5G/σπίτι χωρίς να αφοπλίζει τις κάμερες) + Οι κάμερες εισόδου (AXIS P1448-LE & Tapo C530WS) μένουν μόνιμα ARMED (κλειστό by default το Auto-Pause).",
   "isMandatory": false
 }
