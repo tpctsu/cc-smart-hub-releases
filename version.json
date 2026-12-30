@@ -1,12 +1,12 @@
 {
-  "versionCode": 25,
-  "versionName": "1.0.24",
+  "versionCode": 26,
+  "versionName": "1.0.25",
   "minSupportedVersion": 1,
-  "downloadUrl": "https://github.com/tpctsu/cc-smart-hub-releases/releases/download/v1.0.24/creative-chaos-hub.apk",
-  "apkUrl": "https://github.com/tpctsu/cc-smart-hub-releases/releases/download/v1.0.24/creative-chaos-hub.apk",
-  "apkSizeBytes": 27325632,
-  "apkSha256": "352618F7A4494388E1EAABBD9AD78813D4A06D4602D749287CA91A292EFC79A4",
-  "changelog": "v1.0.24: Υποστήριξη ασφαλούς VPN Tunnel (TRANSPORT_VPN στο StudioLanDetector/SpaceStatusCard για πρόσβαση σε Tapo, εκτυπωτές & ESP32 από 5G/σπίτι χωρίς να αφοπλίζει τις κάμερες) + Οι κάμερες εισόδου (AXIS P1448-LE & Tapo C530WS) μένουν μόνιμα ARMED (κλειστό by default το Auto-Pause).",
-  "releaseNotes": "v1.0.24: Υποστήριξη ασφαλούς VPN Tunnel (TRANSPORT_VPN στο StudioLanDetector/SpaceStatusCard για πρόσβαση σε Tapo, εκτυπωτές & ESP32 από 5G/σπίτι χωρίς να αφοπλίζει τις κάμερες) + Οι κάμερες εισόδου (AXIS P1448-LE & Tapo C530WS) μένουν μόνιμα ARMED (κλειστό by default το Auto-Pause).",
+  "downloadUrl": "https://github.com/tpctsu/cc-smart-hub-releases/releases/download/v1.0.25/creative-chaos-hub.apk",
+  "apkUrl": "https://github.com/tpctsu/cc-smart-hub-releases/releases/download/v1.0.25/creative-chaos-hub.apk",
+  "apkSizeBytes": 27440320,
+  "apkSha256": "9ECDFF3B0A68586A74C11A0042CCC89091F9EBF027C0E38F225EC38C5CE05E15",
+  "changelog": "v1.0.25: Κάρτα «Κάμερες» στο Dashboard με 2 ανάποδα dome εικονίδια (AXIS P1448-LE & Tapo C530WS, πράσινο/γκρι status) + Νέα πλατιά κάρτα «Μέλη στον Χώρο» με αναλυτική οθόνη, + Φωτογραφία Προσώπου (έως 3 γωνίες), + Καταχώρηση Gesture (είσοδος/αποχώρηση), ημερήσια φωτο ρούχων Re-ID, φίλτρα ≥3s & ≤4m και ανενεργή παραμονή.",
+  "releaseNotes": "v1.0.25: Κάρτα «Κάμερες» στο Dashboard με 2 ανάποδα dome εικονίδια (AXIS P1448-LE & Tapo C530WS, πράσινο/γκρι status) + Νέα πλατιά κάρτα «Μέλη στον Χώρο» με αναλυτική οθόνη, + Φωτογραφία Προσώπου (έως 3 γωνίες), + Καταχώρηση Gesture (είσοδος/αποχώρηση), ημερήσια φωτο ρούχων Re-ID, φίλτρα ≥3s & ≤4m και ανενεργή παραμονή.",
   "isMandatory": false
 }
